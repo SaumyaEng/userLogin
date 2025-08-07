@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Admin Dashboard</title></head>
+<body>
+<h2>Admin Dashboard</h2>
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+    <tr th:each="merchant : ${merchants}">
+        <td th:text="${merchant.name}"></td>
+        <td th:text="${merchant.email}"></td>
+        <td th:text="${merchant.active}"></td>
+        <td>
+            <a th:href="@{'/admin/changeStatus/' + ${merchant.id} + '/true'}">Activate</a> |
+            <a th:href="@{'/admin/changeStatus/' + ${merchant.id} + '/false'}">Deactivate</a>
+        </td>
+    </tr>
+</table>
+<a href="/logout">Logout</a>
+</body>
+</html>

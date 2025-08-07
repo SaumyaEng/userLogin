@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Register</title></head>
+<body>
+<h2>Register</h2>
+<div th:if="${error}" style="color:red;">
+    <p th:text="${error}"></p>
+</div>
+<form action="/register" method="post">
+    Name: <input type="text" name="name"/><br>
+    Email: <input type="email" name="email"/><br>
+    Password: <input type="password" name="password"/><br>
+    Confirm Password: <input type="password" name="confirmPassword"/><br>
+    Phone: <input type="text" name="phoneNo"/><br>
+    Address: <input type="text" name="address"/><br>
+    City: <input type="text" name="city"/><br>
+    State: <input type="text" name="state"/><br>
+    Pincode: <input type="text" name="pincode"/><br>
+    Business Type: <input type="text" name="businessType"/><br>
+    Aadhar: <input type="text" name="aadharCard"/><br>
+    PAN: <input type="text" name="panCard"/><br>
+    Role: <select name="role">
+        <option value="MERCHANT">Merchant</option>
+        <option value="ADMIN">Admin</option>
+    </select><br>
+    <button type="submit">Register</button>
+</form>
+</body>
+</html>

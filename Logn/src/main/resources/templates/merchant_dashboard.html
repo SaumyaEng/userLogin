@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head><title>Merchant Dashboard</title></head>
+<body>
+<h2>Welcome, <span th:text="${user.name}"></span></h2>
+<p>Email: <span th:text="${user.email}"></span></p>
+<p>Status: <span th:text="${user.active} ? 'Active' : 'Inactive'"></span></p>
+<a href="/logout">Logout</a>
+</body>
+</html>
